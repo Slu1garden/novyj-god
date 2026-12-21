@@ -8,7 +8,7 @@
 <title>Новогодний ужин</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&family=Great+Vibes&display=swap">
 <style>
-:root{color-scheme:dark;--bg:#232e3b;--card:rgba(6,24,18,.82);--line:rgba(255,255,255,.13);--ink:#f2f3f5;--mut:#a9b8ae;--gold:#f2c14e;--red:#ff4d5e}
+:root{color-scheme:dark;--bg:#232e3b;--card:rgba(24,16,8,.8);--line:rgba(242,193,78,.3);--ink:#f2f3f5;--mut:#cdbb9a;--gold:#f2c14e;--red:#ff4d5e}
 *{box-sizing:border-box;min-width:0}
 html{background:var(--bg);scroll-behavior:smooth}
 body{margin:0;position:relative;min-height:100lvh;background:var(--bg);color:var(--ink);font:16px/1.6 Comfortaa,'Arial Rounded MT Bold',Arial,sans-serif;overflow-x:clip}
@@ -43,13 +43,13 @@ h2{margin:0 0 14px;font:400 clamp(44px,10vw,64px)/1.05 'Great Vibes',cursive;let
 .when div{display:flex;flex-direction:column;align-items:center;line-height:1.1}
 .when small{color:var(--mut);font-size:13px}
 .when b{font-size:64px;font-weight:800;letter-spacing:-.04em;margin:4px 0}
-.card{width:100%;max-width:560px;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:36px 24px;box-shadow:0 30px 60px rgba(0,0,0,.3)}
+.card{width:100%;max-width:560px;background:var(--card);border:1px solid rgba(242,193,78,.32);border-radius:28px;padding:36px 24px;box-shadow:0 30px 60px rgba(0,0,0,.3)}
 .place{margin:0;font-size:28px;font-weight:800}
 .hall{margin:6px 0 0;color:#dfe6e1}
 .addr{margin:4px 0 26px;color:var(--mut)}
-.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:14px;font-weight:700;font-size:15px;text-decoration:none;transition:background .15s,transform .15s;flex:1 1 200px;max-width:260px}
-.btn.main{background:#e6e7ea;color:#111113;box-shadow:0 6px 18px rgba(230,231,234,.16)}
+.btns{display:flex;flex-direction:column;gap:10px;align-items:stretch;max-width:380px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:14px;font-weight:700;font-size:15px;text-decoration:none;transition:background .15s,transform .15s;white-space:nowrap}
+.btn.main{background:#f3e2b8;color:#111113;box-shadow:0 6px 18px rgba(243,226,184,.22)}
 .btn.main:hover{background:#fff}
 .btn.ghost{border:1px solid var(--line);color:var(--ink);background:rgba(255,255,255,.05)}
 .btn.ghost:hover{background:rgba(255,255,255,.1)}
@@ -68,13 +68,13 @@ h2{margin:0 0 14px;font:400 clamp(44px,10vw,64px)/1.05 'Great Vibes',cursive;let
 .rsvp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}
 .rsvp a{display:flex;align-items:center;justify-content:center;min-height:54px;padding:0 10px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--ink);font-weight:700;font-size:15px;text-decoration:none;text-align:center;line-height:1.2;transition:background .15s,transform .15s,border-color .15s}
 .rsvp a:hover{background:rgba(255,255,255,.1)}
-.rsvp a.yes{background:#e6e7ea;color:#111113;border-color:#e6e7ea}
+.rsvp a.yes{background:#f3e2b8;color:#111113;border-color:#f3e2b8}
 .rsvp a.yes:hover{background:#fff}
 .rsvp a:active{transform:scale(.97)}
 .rsvp a:focus-visible,.mus:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .note{margin:16px 0 0;color:var(--mut);font-size:14px}
 @media(max-width:420px){.rsvp{grid-template-columns:minmax(0,1fr)}}
-.mus{position:fixed;z-index:5;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 16px);width:52px;height:52px;border-radius:50%;border:1px solid var(--line);background:rgba(14,32,23,.6);color:var(--ink);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.3);transition:transform .15s}
+.mus{position:fixed;z-index:5;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 16px);width:52px;height:52px;border-radius:50%;border:1px solid var(--line);background:rgba(24,16,8,.6);color:var(--ink);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.3);transition:transform .15s}
 .mus:active{transform:scale(.94)}
 .mus .pa{display:none}.mus.on .pl{display:none}.mus.on .pa{display:block}
 .mus:not(.on)::after{content:"";position:absolute;inset:-1px;border-radius:50%;border:1px solid var(--gold);animation:ring 2.2s ease-out infinite}
@@ -82,9 +82,9 @@ h2{margin:0 0 14px;font:400 clamp(44px,10vw,64px)/1.05 'Great Vibes',cursive;let
 .place-card{padding-top:0;overflow:hidden}
 .photo{position:relative;margin:0 -24px 28px;height:clamp(260px,60vw,340px)}
 .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 52%;display:block}
-.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(7,23,15,0) 55%,rgba(14,32,23,.95))}
-.tip{position:fixed;z-index:5;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 80px);padding:8px 14px;border-radius:999px;background:#e6e7ea;color:#111113;font-size:14px;font-weight:700;white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.3);opacity:0;transform:translateY(8px);transition:opacity .35s ease,transform .35s cubic-bezier(.2,.8,.2,1);pointer-events:none}
-.tip::after{content:"";position:absolute;right:21px;bottom:-5px;width:10px;height:10px;background:#e6e7ea;transform:rotate(45deg);border-radius:2px}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(24,16,8,0) 55%,rgba(24,16,8,.95))}
+.tip{position:fixed;z-index:5;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 80px);padding:8px 14px;border-radius:999px;background:#f3e2b8;color:#111113;font-size:14px;font-weight:700;white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.3);opacity:0;transform:translateY(8px);transition:opacity .35s ease,transform .35s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+.tip::after{content:"";position:absolute;right:21px;bottom:-5px;width:10px;height:10px;background:#f3e2b8;transform:rotate(45deg);border-radius:2px}
 .tip.show{opacity:1;transform:none}
 .credit{margin:28px 0 0;color:var(--mut);font-size:13px}
 
